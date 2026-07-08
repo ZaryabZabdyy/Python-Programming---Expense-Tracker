@@ -22,15 +22,13 @@ A high-efficiency, console-based financial ledger utility built using Python. Th
 The ledger engine coordinates state across nested object entities:
 
 ### 📊 Financial Row Schema
-```json
+
 {
   "item_lowercase_key": {
     "display_name": "Original User Casing String",
     "price": "Aggregated Integer Sum"
   }
 }
-
----
 
 ### 🔁 Process Sequence Diagram
 ### [User Action Input]
