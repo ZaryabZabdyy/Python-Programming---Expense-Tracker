@@ -31,9 +31,15 @@ The ledger engine coordinates state across nested object entities:
 }
 
 ### 🔁 Process Sequence Diagram
-### [User Action Input]
+[User Action Input]
         │
         ├───> Option 1: [Add/Merge] ──> Validates Data ──> Lowercases Key ──> Updates Price & Global Total
         ├───> Option 2: [View Summary] ──> Reads Hash Entries ──> Iterates & Prints Key-Values
         ├───> Option 3: [Delete Record] ──> Finds Target Key ──> Subtracts Cost ──> Safe-Deletes Object
         └───> Option 4: [Shutdown] ──> Calculates Final Audit Summary ──> Terminals
+
+---
+### 🛠️ Tech Stack & Prerequisites
+* **Environment:** Python 3.8 or higher
+* **Core Libraries:** Uses native Python built-in modules (Zero external installations required)
+
