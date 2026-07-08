@@ -43,3 +43,11 @@ The ledger engine coordinates state across nested object entities:
 * **Environment:** Python 3.8 or higher
 * **Core Libraries:** Uses native Python built-in modules (Zero external installations required)
 
+---
+### 🔮 Upcoming Updates & Production Roadmap
+We are consistently scaling the code patterns to match corporate enterprise architecture layouts:
+
+* **File System Persistence:** Implementing file operations (open/write) to write state arrays permanently onto a local JSON or flat .txt sheet so records stay saved between app reboots.
+* **Visual Graph Dashboarding:** Integrating data parsing charts using standard plotting tools to map financial categories into custom terminal graphs.
+* **Full CRUD Migration to SQL Server:** Porting the core in-memory state tracking to a dedicated relational schema via structured stored procedures or Entity Framework logic.
+
